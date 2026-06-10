@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="549.0" prefWidth="446.0" style="-fx-background-color: #E9D4FF;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.encuesta.HelloController">
+   <children>
+      <Label layoutX="92.0" layoutY="28.0" text="ENCUESTA DE CULTURA GENERAL">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="55.0" text="Pregunta 1">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="82.0" text="¿Cuál es el río más largo del mundo?" />
+      <RadioButton fx:id="rbAmazonas" layoutX="26.0" layoutY="108.0" text="Amazonas" />
+      <RadioButton fx:id="rbNilo" layoutX="26.0" layoutY="134.0" text="Nilo" />
+      <RadioButton fx:id="rbYangste" layoutX="190.0" layoutY="108.0" text="Yangste" />
+      <Label layoutX="26.0" layoutY="160.0" text="Pregunta 2">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="180.0" text="¿Quién pintó la Mona Lisa?" />
+      <RadioButton fx:id="rbMiguelAngel" layoutX="26.0" layoutY="204.0" text="Miguel Angel" />
+      <RadioButton fx:id="rbLeonardodaVinci" layoutX="26.0" layoutY="229.0" text="Leonardo da Vinci" />
+      <RadioButton fx:id="rbPabloPicasso" layoutX="190.0" layoutY="204.0" text="Pablo Picasso" />
+      <Label layoutX="26.0" layoutY="254.0" text="Pregunta 3">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="278.0" text="¿Cuál es el país más grande del mundo por superficie?" />
+      <RadioButton fx:id="rbCanada" layoutX="26.0" layoutY="304.0" text="Canada" />
+      <RadioButton fx:id="rbChina" layoutX="26.0" layoutY="328.0" text="China" />
+      <RadioButton fx:id="rbRusia" layoutX="190.0" layoutY="304.0" text="Rusia" />
+      <Label layoutX="26.0" layoutY="353.0" text="Pregunta 4">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="373.0" text="¿Cuántos huesos tiene aproximadamente un adulto?" />
+      <RadioButton fx:id="rb206" layoutX="26.0" layoutY="390.0" text="206" />
+      <RadioButton fx:id="rb186" layoutX="26.0" layoutY="415.0" text="186" />
+      <RadioButton fx:id="rb226" layoutX="190.0" layoutY="390.0" text="226" />
+      <Button layoutX="170.0" layoutY="451.0" mnemonicParsing="false" onAction="#btnCalificar" style="-fx-background-color: #FEF9C2;" text="CALIFICAR">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="12.0" />
+         </font></Button>
+      <Label fx:id="lblMensaje" layoutX="31.0" layoutY="486.0" prefHeight="51.0" prefWidth="375.0" />
+   </children>
+</AnchorPane>
