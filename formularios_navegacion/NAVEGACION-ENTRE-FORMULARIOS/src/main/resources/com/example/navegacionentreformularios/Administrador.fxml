@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="396.0" prefWidth="539.0" style="-fx-background-color: #05DF72;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.navegacionentreformularios.AdministradorController">
+   <children>
+      <Label layoutX="155.0" layoutY="34.0" text="PANEL ADMINISTRADOR">
+         <font>
+            <Font name="Times New Roman Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnCerrar" layoutX="188.0" layoutY="259.0" mnemonicParsing="false" onAction="#btnCerrar" style="-fx-background-color: #ED6AFF; -fx-border-color: #000000;" text="CERRAR SESION">
+         <font>
+            <Font name="Myanmar Text Bold" size="14.0" />
+         </font></Button>
+      <TextArea layoutX="88.0" layoutY="72.0" prefHeight="168.0" prefWidth="381.0" text="                  Bienvenido al Panel de Administración&#10;&#10;Desde este módulo podrá gestionar usuarios,&#10;productos, reportes y supervisar las operaciones&#10;del sistema de manera segura y eficiente.">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextArea>
+   </children>
+</AnchorPane>
